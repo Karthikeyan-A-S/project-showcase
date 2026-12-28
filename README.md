@@ -16,11 +16,17 @@ The pipeline combines news and Reddit search results with historical passages re
 
 **Smart Learning** takes that idea into the classroom. Teachers upload an electronics lab manual. The system extracts diagrams, reads component labels with OCR and traces connections to produce a circuit description. It flags uncertain results for review. Teachers can edit AI-generated lessons before publishing them, and students can experiment with a copy of the circuit.
 
-[Frontend](https://github.com/Karthikeyan-A-S/smart_learning_frontend) · [Backend](https://github.com/Karthikeyan-A-S/smart_learning_backend) · [Example of detected components and wires](https://github.com/Karthikeyan-A-S/smart_learning_backend/blob/main/smart_pipeline/examples/bjt/overlay.png)
+[Frontend and classroom screenshots](https://github.com/Karthikeyan-A-S/smart_learning_frontend#inside-the-classroom) · [Backend and diagram recognition](https://github.com/Karthikeyan-A-S/smart_learning_backend#how-a-diagram-becomes-a-circuit)
 
-**Try the student experience in [Fluxbench](https://karthikeyan-a-s.github.io/fluxbench/).** In the standalone simulator, change the resistance from 1 to 2 kΩ and press Enter. Watch the capacitor charge more slowly, then open **Calculations** to see why.
+**From paper to an interactive lesson.** The first image shows the app’s built-in walkthrough identifying components in a diode circuit. The second shows a sample student lesson on charging a capacitor.
 
-[![Fluxbench showing the charging curve for a capacitor in a 5 V circuit](https://raw.githubusercontent.com/Karthikeyan-A-S/fluxbench/main/docs/rc-lab.png)](https://karthikeyan-a-s.github.io/fluxbench/)
+| Component detection walkthrough | Student lesson |
+| --- | --- |
+| ![Component detection and orientation in the Smart Learning walkthrough](https://raw.githubusercontent.com/Karthikeyan-A-S/smart_learning_backend/main/docs/screenshots/detect.png) | ![Student view of a sample capacitor experiment](https://raw.githubusercontent.com/Karthikeyan-A-S/smart_learning_frontend/main/docs/screenshots/student.png) |
+
+**Try the experiment in [Fluxbench](https://karthikeyan-a-s.github.io/fluxbench/).** The screenshot below shows the simulator inside Smart Learning. In the standalone demo, change the resistance from 1 to 2 kΩ and press Enter. Watch the capacitor charge more slowly, then open **Calculations** to see why.
+
+[![Smart Learning workbench with the RC circuit and charging curve](https://raw.githubusercontent.com/Karthikeyan-A-S/smart_learning_frontend/main/docs/screenshots/simulation.png)](https://karthikeyan-a-s.github.io/fluxbench/)
 
 [Simulator source](https://github.com/Karthikeyan-A-S/fluxbench)
 
