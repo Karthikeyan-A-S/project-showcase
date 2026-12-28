@@ -6,7 +6,7 @@ I built a retrieval-augmented generation (RAG) pipeline to put social posts in c
 
 The pipeline combines news and Reddit search results with historical passages retrieved from ChromaDB. A cross-encoder ranks each passage against the original post. Gemini receives the five strongest matches, or fewer when less evidence is available. I return those passages alongside the summary so readers can check what informed it.
 
-[GitHub](https://github.com/Karthikeyan-A-S/trendwise-ai-public) · [Read the retrieval and ranking code](https://github.com/Karthikeyan-A-S/trendwise-ai-public/blob/main/backend/python-backend/app.py#L140-L175)
+[GitHub](https://github.com/Karthikeyan-A-S/trendwise-ai) · [Read the retrieval and ranking code](https://github.com/Karthikeyan-A-S/trendwise-ai/blob/main/backend/python-backend/app.py#L140-L175)
 
 ## CircuitIQ and Smart Learning
 
